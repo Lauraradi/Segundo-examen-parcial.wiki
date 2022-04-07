@@ -1,4 +1,4 @@
-## Codesys
+## Codesys, PLC y Arduino
 
 **Stop:** Detiene el programa  
 **Start:** Inicia el programa  
