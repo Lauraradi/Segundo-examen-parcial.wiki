@@ -1,1 +1,1 @@
-Aquí va mi parte
+En este caso, toda la representación se va hacer con leds y la transición de tiempos reales que encontramos en la etapa de diseño. Los leds se dividen por color de forma que el rojo representa las motobombas y el tanque de 2000L, los amarillos las válvulas, el verde los tanques de 1000L, el blanco los sensores de ultrasonido, uno rojo para el sensor de ultrasonido del tanque y finalmente otro verde para indicar que está llenando el detergente. 
